@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * TeemuSormunen / K9414
 * Versionumero 0.01
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
 
 
 
