@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-# ![vaatimusmäärittely](Vaatimusmäärittely)
+# ![vaatimusmäärittely](Vaatimusmaarittely)
 
 
 
