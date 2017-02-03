@@ -17,6 +17,9 @@ Karo Saharinen
 ### Vaatimusmäärittelyn toimittaja
 Teemu Sormunen
 
+## Sidosrymä
+
+## Asiakasprofiilit
 
 ## Asiakastarina
 
