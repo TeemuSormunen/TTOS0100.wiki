@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-# ![vaatimusmäärittely](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely)
+# Palvelun vaatimusmäärittely
 
 
 
