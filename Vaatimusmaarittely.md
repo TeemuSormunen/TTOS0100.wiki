@@ -20,6 +20,9 @@ Teemu Sormunen
 
 ## Asiakastarina
 
+## Asiakaspolku(Customer journey)
+![](https://github.com/TeemuSormunen/TTOS0100/raw/master/Asiakaspolku.PNG)
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
