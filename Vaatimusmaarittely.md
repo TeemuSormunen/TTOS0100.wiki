@@ -23,6 +23,7 @@ Teemu Sormunen
 [Asiakasprofiilit](Asiakasprofiilit)
 
 ## Asiakastarina
+Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen hän laittaa aiheen järjestelmään. Koulutusvastaava arvioi aiheen ja jos hyväksyy sen, niin hän määrää työlle kaksi ohjaajaa. Opiskelija tekee opinnäytetyön. Kun työ on valmis hän lisää sen Järjestelmään, jonka jälkeen se arvioidaan : itsearviointi, vertaisarviointi, tilaaja arviointi, ohjaaja1 arvioi ja ohjaaja2 arvioi. Kun työ on hyväksytty opiskelija voi valimistua
 
 ## Asiakaspolku(Customer journey)
 ![](https://github.com/TeemuSormunen/TTOS0100/raw/master/Asiakaspolku.PNG)
