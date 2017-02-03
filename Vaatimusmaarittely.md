@@ -20,24 +20,7 @@ Teemu Sormunen
 
 ## Asiakastarina
 
-
-
-
-
-
-
-
-
-
-
-## Asiakaspolku (Customer Journey)
-
-
-
-
-
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
@@ -49,17 +32,9 @@ Teemu Sormunen
 | GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
-
-
-
-
-
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -72,10 +47,7 @@ Teemu Sormunen
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
-
 ### Suorituskyky? (Performance)
-
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -85,18 +57,13 @@ Teemu Sormunen
 
 ### Luotettavuus?
 
-
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
-
 ### Tietoturva?
-
-
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -109,8 +76,6 @@ Teemu Sormunen
 
 ### Käytettävyys
 
-
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
@@ -119,18 +84,9 @@ Teemu Sormunen
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
-
 ## Palvelu MockUp-prototyyppi
 
-
-
-
-![]()
-
-
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
-
-
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
@@ -141,8 +97,6 @@ Teemu Sormunen
 | [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
 
 ## Julkaisun suunnitelma
 
@@ -157,9 +111,6 @@ Teemu Sormunen
 # Palvelun/ohjelmiston arkkitehtuuri 
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![]()
-
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
 
@@ -177,9 +128,6 @@ Teemu Sormunen
 
 ER-kaavio
 
-![]()
-
-
 # Testauksen vaatimukset (Testing requirements)
 
 ### Testattavuus
@@ -192,20 +140,12 @@ ER-kaavio
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 
-
-
 # Tunnistetut riskit ja testikohteet
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
 
-
-
 ### Dokumentit, standardit ja lähteet
-
-
-
-
 *Lähteet*
 
 | ID | Lähde | Kuvaus | Linkki | 
