@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-# ![vaatimusmäärittely](Vaatimusmaarittely)
+# ![vaatimusmäärittely](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely)
 
 
 
