@@ -1,3 +1,3 @@
 #Asiakaspolku
 
-()[https://github.com/TeemuSormunen/TTOS0100/blob/master/Asiakaspolku.PNG]
+!(asd)[https://github.com/TeemuSormunen/TTOS0100/blob/master/Asiakaspolku.PNG]
