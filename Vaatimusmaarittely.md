@@ -20,6 +20,7 @@ Teemu Sormunen
 ## Sidosrymä
 ![](https://i.imgur.com/Jf3Ohng.png)
 ## Asiakasprofiilit
+![](Asiakasprofiilit)
 
 ## Asiakastarina
 
