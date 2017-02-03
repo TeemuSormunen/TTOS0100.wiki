@@ -12,10 +12,10 @@
 
 
 ### Vaatimusmäärittelytyön tilaaja
-
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
-
+Teemu Sormunen
 
 
 ## Asiakastarina
@@ -28,13 +28,12 @@
 
 
 
-![]()
+
 
 ## Asiakaspolku (Customer Journey)
 
 
 
-![]()
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
@@ -55,7 +54,7 @@
 
 
 
-![]()
+
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
