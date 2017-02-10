@@ -13,7 +13,7 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * TeemuSormunen / K9414
-* Versionumero 0.01
+* Versionumero 0.03
 * [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
 
 
