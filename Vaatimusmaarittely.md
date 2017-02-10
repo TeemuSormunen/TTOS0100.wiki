@@ -47,10 +47,10 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Palveluun kirjaudutaan asio tunnuksilla | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Oppilaan pitää pystyä lisäämään tiedostoja palveluun | Mikä osa-alue | Kuka vastaa | 
+| REQ003 | Oppilaan  pitää pystyä määrittämään vertaisarvioija | Mikä osa-alue | Kuka vastaa | 
+| REQ004 | Käyttäjä voi syöttää kirjallisia arvioita palveluun  | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
