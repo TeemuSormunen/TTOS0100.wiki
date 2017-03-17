@@ -45,7 +45,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ001 | Palveluun kirjaudutaan asio tunnuksilla | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Oppilaan pitää pystyä lisäämään tiedostoja palveluun | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Oppilaan  pitää pystyä määrittämään vertaisarvioija | Mikä osa-alue | Kuka vastaa | 
@@ -56,7 +56,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Järjestelän tulee toimia kaikilla yleisimmillä selaimilla |
 | REQ00x | Kielivaihtoehdot suomi ja englanti |
 | REQ00x | Vaatimus? |
