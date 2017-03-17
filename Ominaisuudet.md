@@ -1,0 +1,2 @@
+## Ominaisuudet
+Tärkeät ominaisuudet
