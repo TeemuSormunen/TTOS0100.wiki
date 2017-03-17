@@ -1,11 +1,6 @@
 # Vaatimusmäärittely
 
-
-
 ## Johdatus
-
-
-
 
 ### Palvelukuvaus
 Opinnäytetyön arviointityökalu
@@ -28,16 +23,6 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 ## Asiakaspolku(Customer journey)
 ![](https://github.com/TeemuSormunen/TTOS0100/raw/master/Asiakaspolku.PNG)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -50,7 +35,12 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | REQ002 | Oppilaan pitää pystyä lisäämään tiedostoja palveluun | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Oppilaan  pitää pystyä määrittämään vertaisarvioija | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Käyttäjä voi syöttää kirjallisia arvioita palveluun  | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Jos salasana syötetään väärin 3 kertaa 5min aikana estetään  | Mikä osa-alue | Kuka vastaa | 
+| REQ006 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
+| REQ007 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
+| REQ008 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
+| REQ009 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
+| REQ010 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
