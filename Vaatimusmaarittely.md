@@ -45,7 +45,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|
+|:-:|:-:|:-:|:-:|
 | REQ001 | Palveluun kirjaudutaan asio tunnuksilla | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Oppilaan pitää pystyä lisäämään tiedostoja palveluun | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Oppilaan  pitää pystyä määrittämään vertaisarvioija | Mikä osa-alue | Kuka vastaa | 
@@ -67,7 +67,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 ### Suorituskyky? (Performance)
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Arviointi sivun luomisen tulee tapahtua alle 4 sekunnin | Suorituskyky | Kuka vastaa | 
 | REQ00x | Vaatimus? | Suorituskyky |
 | REQ00x | Vaatimus? | Suorituskyky |
@@ -76,13 +76,13 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 ### Tietoturva?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | REQ00x | Vain opinnäytetyöhön määrätyt henkilöt näkevät työn |
 | REQ00x | Yhteyden pitää olla salattu | 
 | REQ00x | Jos järjestelmässä ei tehdä mitään 15min, järjestelmä kijautuu automaattisesti ulos  | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Vaatimus? |
+| REQ00x | Vaatimus? | 
+| REQ00x | Vaatimus? |
 
 
 ## Palvelu MockUp-prototyyppi
