@@ -36,30 +36,30 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | REQ003 | Oppilaan  pitää pystyä määrittämään vertaisarvioija | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Käyttäjä voi syöttää kirjallisia arvioita palveluun  | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Jos salasana syötetään väärin 3 kertaa 5min aikana estetään palvelun käyttö kyseisestä IP:osoitteesta muutamaksi tunniksi  | Mikä osa-alue | Kuka vastaa | 
-| REQ006 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
-| REQ007 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
-| REQ008 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
-| REQ009 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
-| REQ010 | Käyttäjä voi syöttää arvosanoja palveluun | Mikä osa-alue | Kuka vastaa | 
+| REQ006 | Oppilas voi poistaa työn palvelusta | Mikä osa-alue | Kuka vastaa | 
+| REQ007 |  | Mikä osa-alue | Kuka vastaa | 
+| REQ008 |  | Mikä osa-alue | Kuka vastaa | 
+| REQ009 |  | Mikä osa-alue | Kuka vastaa | 
+| REQ010 |  | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Järjestelän tulee toimia kaikilla yleisimmillä selaimilla |
-| REQ00x | Kielivaihtoehdot suomi ja englanti |
-| REQ00x | toimii vähintään 250:n yhtäaikaisen käyttäjän käyttäesssä palvelua |
-| REQ00x | UTF-8 tuki |
-| REQ00x | Järjestelmä lähettää ilmoituksen arvioille ladatusta työstä |
+| REQ01x | Järjestelän tulee toimia kaikilla yleisimmillä selaimilla |
+| REQ02x | Kielivaihtoehdot suomi ja englanti |
+| REQ03x | toimii vähintään 250:n yhtäaikaisen käyttäjän käyttäesssä palvelua |
+| REQ04x | UTF-8 tuki |
+| REQ05x | Järjestelmä lähettää ilmoituksen arvioille ladatusta työstä |
 
 
 ### Suorituskyky? (Performance)
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Arviointi sivun luomisen tulee tapahtua alle 4 sekunnin | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vähintään 300 käyttäjää voi käyttää palvelua samanaikaisesti | Suorituskyky | Kuka vastaa |
+| REQ01x | Arviointi sivun luomisen tulee tapahtua alle 4 sekunnin | Suorituskyky | Kuka vastaa | 
+| REQ02x | Vähintään 300 käyttäjää voi käyttää palvelua samanaikaisesti | Suorituskyky | Kuka vastaa |
 
 
 
@@ -67,19 +67,16 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vain opinnäytetyöhön määrätyt henkilöt näkevät työn |||
-| REQ00x | Yhteyden pitää olla salattu | ||
-| REQ00x | Jos järjestelmässä ei tehdä mitään 15min, järjestelmä kijautuu automaattisesti ulos | ||
-| REQ00x | Vaatimus? | ||
-| REQ00x | Vaatimus? | ||
-| REQ00x | Vaatimus? | ||
+| REQ01x | Vain opinnäytetyöhön määrätyt henkilöt näkevät työn |||
+| REQ02x | Yhteyden pitää olla salattu | ||
+| REQ03x | Jos järjestelmässä ei tehdä mitään 15min, järjestelmä kijautuu automaattisesti ulos | ||
+
 
 
 ## Palvelu MockUp-prototyyppi
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
-
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
