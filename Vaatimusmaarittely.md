@@ -77,16 +77,13 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 
 ## Palvelu MockUp-prototyyppi
 
+
+## Tärkeimmät tunnistetut ominaisuudet (Features)
+
+
+| Ominaisuus | Prioriteetti | Muuta |
+| :-: | :-: | :-: |
+| Tiedostojen tallennus | Tärkeä | |
+| Arviointi | Tärkeä | |
+| Kielivalinta | Tärkeä | |
 #
-### Dokumentit, standardit ja lähteet
-*Lähteet*
-
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
-
-
