@@ -20,7 +20,7 @@ Todennäköinen asiakas. Helppo opiskelija
 
 ## Asiakasprofiili 2
 
-![](https://img.clipartfest.com/24d9209e59841dd860229109155de011_people-standing-clipart-clipart-standing-man_300-300.png)
+![](https://github.com/TeemuSormunen/TTOS0100/blob/master/person-clipart.png)
 
   * Teppo Touhukas
   * 30 vuotias opiskelija
