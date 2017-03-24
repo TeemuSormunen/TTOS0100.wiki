@@ -50,8 +50,8 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | REQ00x | Järjestelän tulee toimia kaikilla yleisimmillä selaimilla |
 | REQ00x | Kielivaihtoehdot suomi ja englanti |
 | REQ00x | toimii vähintään 250:n yhtäaikaisen käyttäjän käyttäesssä palvelua |
-| REQ00x | Vaatimus? |
-| REQ00x | Vaatimus? |
+| REQ00x | UTF-8 tuki |
+| REQ00x | Järjestelmä lähettää ilmoituksen arvioille ladatusta työstä |
 
 
 ### Suorituskyky? (Performance)
@@ -59,8 +59,8 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ00x | Arviointi sivun luomisen tulee tapahtua alle 4 sekunnin | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky |
-| REQ00x | Vaatimus? | Suorituskyky |
+| REQ00x | Vähintään 300 käyttäjää voi käyttää palvelua samanaikaisesti | Suorituskyky | Kuka vastaa |
+
 
 
 ### Tietoturva?
