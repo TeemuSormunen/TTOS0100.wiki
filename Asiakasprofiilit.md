@@ -1,7 +1,7 @@
 
 # Asiakasprofiilit
 
-## Asiakasprofiili
+## Asiakasprofiili 1
 
 
 ![](https://img.clipartfest.com/24d9209e59841dd860229109155de011_people-standing-clipart-clipart-standing-man_300-300.png)
@@ -16,9 +16,9 @@ Todennäköinen asiakas. Helppo opiskelija
 ## Välineet ja vehkeet
  taidokas ATK:n käyttäjä. Omistaa pöytäkoneen ja läppärin ja muita nykyajan hömötyksiä
 
-Käyttäjä
 
-## Asiakasprofiili
+
+## Asiakasprofiili 2
 
 ![](https://img.clipartfest.com/24d9209e59841dd860229109155de011_people-standing-clipart-clipart-standing-man_300-300.png)
 
@@ -32,9 +32,9 @@ Käyttäjä
 ## Välineet ja Vehkeet
 Teppo on aina ollut kiinnostunut enemmän autoista kuin tietokoneista. Omistaa vain halpisläppärin jota käyttää vain nettiauton ja iltalehden selailuun
 
-Käyttäjä
 
-## Asiakasprofiili
+
+## Asiakasprofiili 3
 
 ![](https://github.com/TeemuSormunen/TTOS0100/blob/master/hacker.jpg?raw=true)
 
@@ -46,21 +46,47 @@ Käyttäjä
   Hakkeri.
 
 ## Välineet ja Vehkeet
-Heikki on lahjakas Tietokoneiden käyttäjä
 
-Käyttäjä
-## Asiakasprofiili
 
-![](https://img.clipartfest.com/24d9209e59841dd860229109155de011_people-standing-clipart-clipart-standing-man_300-300.png)
 
-  * Teppo Touhukas
-  * 30 vuotias opiskelija
-  * Valmistunut n.10 vuotta sitten ajoneuvoasentajaksi jonkun peräkylän ammattikoulusta mutta 
+## Asiakasprofiili 4
+
+![]()
+
+  * 
+  * 
+  * 
  
 ## Ryhmä/segmentti:
-  Hankala asiakas. Vaikea opiskelija 
+   
 
 ## Välineet ja Vehkeet
-Teppo on aina ollut kiinnostunut enemmän autoista kuin tietokoneista. Omistaa vain halpisläppärin jota käyttää vain nettiauton ja iltalehden selailuun
 
-Käyttäjä
+## Asiakasprofiili 5
+
+![]()
+
+  * 
+  * 
+  * 
+ 
+## Ryhmä/segmentti:
+   
+
+## Välineet ja Vehkeet
+
+## Asiakasprofiili 6
+
+![]()
+
+  * 
+  * 
+  * 
+ 
+## Ryhmä/segmentti:
+   
+
+## Välineet ja Vehkeet
+
+
+
