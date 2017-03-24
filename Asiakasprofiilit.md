@@ -36,7 +36,7 @@ Käyttäjä
 
 ## Asiakasprofiili
 
-![](https://img.clipartfest.com/24d9209e59841dd860229109155de011_people-standing-clipart-clipart-standing-man_300-300.png)
+![](https://github.com/TeemuSormunen/TTOS0100/blob/master/hacker.jpg?raw=true)
 
   * Heikki Hakkeri
   * 25 vuotias Syrjäytynyt yhteiskunnan elätti
