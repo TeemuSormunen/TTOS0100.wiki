@@ -37,7 +37,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | REQ004 | Käyttäjä voi syöttää kirjallisia arvioita palveluun  | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Jos salasana syötetään väärin 3 kertaa 5min aikana estetään palvelun käyttö kyseisestä IP:osoitteesta muutamaksi tunniksi  | Mikä osa-alue | Kuka vastaa | 
 | REQ006 | Oppilas voi poistaa työn palvelusta | Mikä osa-alue | Kuka vastaa | 
-| REQ007 |  | Mikä osa-alue | Kuka vastaa | 
+| REQ007 |  | KV voi asettaa työlle arvioijia | Kuka vastaa | 
 | REQ008 |  | Mikä osa-alue | Kuka vastaa | 
 | REQ009 |  | Mikä osa-alue | Kuka vastaa | 
 | REQ010 |  | Mikä osa-alue | Kuka vastaa | 
@@ -59,7 +59,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ01x | Arviointi sivun luomisen tulee tapahtua alle 4 sekunnin | Suorituskyky | Kuka vastaa | 
-| REQ02x | Vähintään 300 käyttäjää voi käyttää palvelua samanaikaisesti | Suorituskyky | Kuka vastaa |
+| REQ02x | | Suorituskyky | Kuka vastaa |
 
 
 
