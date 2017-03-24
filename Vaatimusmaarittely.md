@@ -67,9 +67,9 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|
-| REQ00x | Vain opinnäytetyöhön määrätyt henkilöt näkevät työn |
-| REQ00x | Yhteyden pitää olla salattu | 
-| REQ00x | Jos järjestelmässä ei tehdä mitään 15min, järjestelmä kijautuu automaattisesti ulos  | 
+| REQ00x | Vain opinnäytetyöhön määrätyt henkilöt näkevät työn |||
+| REQ00x | Yhteyden pitää olla salattu | ||
+| REQ00x | Jos järjestelmässä ei tehdä mitään 15min, järjestelmä kijautuu automaattisesti ulos | ||
 | REQ00x | Vaatimus? | ||
 | REQ00x | Vaatimus? | ||
 | REQ00x | Vaatimus? | ||
