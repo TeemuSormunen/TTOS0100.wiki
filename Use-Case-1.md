@@ -37,7 +37,7 @@ Jokin menee vikaan ja tiedosto ei lataudu palveluun
 
 
 
-  * P2	
+ 
 	
 ### Lopputulos	
 
