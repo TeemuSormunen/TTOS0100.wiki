@@ -23,7 +23,8 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 ## Asiakaspolku(Customer journey)
 ![](https://github.com/TeemuSormunen/TTOS0100/raw/master/Asiakaspolku.PNG)
 
-
+## Touchpoint
+![](https://github.com/TeemuSormunen/TTOS0100/blob/master/Touchpoint.png)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
