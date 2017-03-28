@@ -11,10 +11,10 @@ Opiskelija lataa opinnäytetyönsä palveluun arviointia varten
 ###Laatija	Teemu Sormunen
 
   * 28.3.2017 1.0
-  * Opinnäytetyön lataaminen
+  * Opinnäytetyön lataaminen opiskelijan näkökulmasta
   
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
   * Opiskelija : Luku- ja kirjoitusoikeudet 
   * Pääkäyttäjä : Kaikki oikeudet
