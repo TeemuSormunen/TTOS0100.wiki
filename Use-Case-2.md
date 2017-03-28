@@ -42,7 +42,7 @@ Ohjaajan arvionti on tallennettu palveluun
 
 ### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
-Ruuhka-aikoina n.150 kertaa päivässä
+Ruuhka-aikoina arviointeja n.200 kertaa viikossa
 
 
 
