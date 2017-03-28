@@ -75,7 +75,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 
 
 ## Palvelu MockUp-prototyyppi
-
+![](https://github.com/TeemuSormunen/TTOS0100/blob/master/mokki.PNG)
 [MockUp](https://www.fluidui.com/editor/live/preview/p_CRJUgBeVr92vmJWkDFJFwhILTHggfuzt.1490736311393)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
