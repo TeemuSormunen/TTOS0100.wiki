@@ -35,7 +35,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | REQ001 | Palveluun kirjaudutaan asio tunnuksilla | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Oppilaan pitää pystyä lisäämään tiedostoja palveluun | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Oppilaan  pitää pystyä määrittämään vertaisarvioija | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Käyttäjä voi syöttää kirjallisia arvioita palveluun  | Mikä osa-alue | Kuka vastaa | 
+| REQ004 | Käyttäjä voi syöttää kirjallista palautetta palveluun  | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Jos salasana syötetään väärin 3 kertaa 5min aikana estetään palvelun käyttö kyseisestä IP:osoitteesta muutamaksi tunniksi  | Mikä osa-alue | Kuka vastaa | 
 | REQ006 | Oppilas voi poistaa työn palvelusta | Mikä osa-alue | Kuka vastaa | 
 | REQ007 |  KV voi asettaa työlle arvioijia | Mikä osa-alue | Kuka vastaa | 
