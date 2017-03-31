@@ -88,4 +88,4 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 #
 
 ## Testitapaukset
-* ![Testitapaus 1](https://github.com/TeemuSormunen/TTOS0100/wiki/Testitapaus-1)
+* [Testitapaus 1](https://github.com/TeemuSormunen/TTOS0100/wiki/Testitapaus-1)
