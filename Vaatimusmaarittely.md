@@ -86,3 +86,5 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | Arviointi | Tärkeä | |
 | Kielivalinta | Tärkeä | |
 #
+
+## Testitapaukset
