@@ -39,9 +39,9 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | REQ005 | Jos salasana syötetään väärin 3 kertaa 5min aikana estetään palvelun käyttö kyseisestä IP:osoitteesta muutamaksi tunniksi  | Mikä osa-alue | Kuka vastaa | 
 | REQ006 | Oppilas voi poistaa työn palvelusta | Mikä osa-alue | Kuka vastaa | 
 | REQ007 |  KV voi asettaa työlle arvioijia | Mikä osa-alue | Kuka vastaa | 
-| REQ008 |  | Mikä osa-alue | Kuka vastaa | 
-| REQ009 |  | Mikä osa-alue | Kuka vastaa | 
-| REQ010 |  | Mikä osa-alue | Kuka vastaa | 
+| REQ008 | Palvelu lähettää ilmoituksen ohjaajalle kun hänet on määrätty ohjaajaksi työlle | Mikä osa-alue | Kuka vastaa | 
+| REQ009 | Näytölle tulee ilmoitus kun tiedosto on ladattu onnistuneesti palveluun | Mikä osa-alue | Kuka vastaa | 
+| REQ010 | Palvelu lähettää opiskelijalle ilmoituksen kun työ on arviotu lopullisesti | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -60,7 +60,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | REQ01x | Arviointi sivun luomisen tulee tapahtua alle 4 sekunnin | Suorituskyky | Kuka vastaa | 
-| REQ02x | | Suorituskyky | Kuka vastaa |
+| REQ02x | Palvelu ei saa hidastua useista useista yhtäaikaisista latauksista | Suorituskyky | Kuka vastaa |
 
 
 
