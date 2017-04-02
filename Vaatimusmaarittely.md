@@ -29,6 +29,9 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 ## Yleiset käyttötapaukset (General Use Cases)
 ### UseCase 1
 ![](https://github.com/TeemuSormunen/TTOS0100/blob/master/UseCase1.png)
+
+### UseCase 2
+![](https://github.com/TeemuSormunen/TTOS0100/blob/master/UseCase2.png)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
