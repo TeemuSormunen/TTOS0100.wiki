@@ -26,6 +26,7 @@ Pitää olla kirjautuneena palveluun
 Askel ja odotettu tulos
 
    step 1: Valitaan tiedosto joka halutaan lisätä:    tiedostopolun pitäisi näkyä palvelussa 
+
    step 2: Painetaan lähetä nappia:    Tiedoston pitäisi latautua palveluun
 
 
