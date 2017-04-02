@@ -1,45 +1,37 @@
-Testitapaus ID : TCID1234
-
-    Testitapauksen suunnittelija: xxxx
-    Testitapauksen hyväksyjä: xx
-    Luontipvm : 26.0x.20xx
+Testitapaus ID : Testi0004
+    Testitapauksen suunnittelija: Teemu Sormunen
+    Testitapauksen hyväksyjä: Teemu Sormunen
+    Luontipvm : 2.04.2017
 
 Päivityshistoria
 
-    versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+    versio 1 - 2.04.2017 - Teemu Sormunen - testitapaus luotu
 
 Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-Lähde testille
+Testataan tiedoston poistaminen palvelusta
 
 Minkä pohjalta testi on suunniteltu?
 
-    vaatimus,ominaisuus,
+    REQ006 	Oppilas voi poistaa työn palvelusta
 
 Alkutilanne (Pre-state):
 
-    Mitä pitää olla valmiina ennen testin suorittamista?
+   Tiedosto ladattuna palveluun
 
 Testiaskeleet (Test Steps)
 
 Askel ja odotettu tulos
 
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
+    Step1: Painetaan Tiedoston nimen peräsää olevaa 'Poista' nappia: Aukeaa ponnahdus ikkuna jossa käyttäjältä kysytään onko hän varma tiedoston poistosta.
+
+    Step2: Painetaa ponnahdus ikkunassa olevaa 'Kyllä' painiketta: Tiedosto poistetaan palvelusta
+
 
 Huomioitava testin aikana
-
-    Huomio 1
 
 Testin lopputilanne (End-State)
 Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-    PASS:
-    FAIL:
+    PASS: Tiedosto on poistettu palvelusta
+    FAIL: Tiedoston poisto epäonnistui
