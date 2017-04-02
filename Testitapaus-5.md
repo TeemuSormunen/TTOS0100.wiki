@@ -1,45 +1,37 @@
-Testitapaus ID : TCID1234
+Testitapaus ID : Tsti0005
 
-    Testitapauksen suunnittelija: xxxx
-    Testitapauksen hyväksyjä: xx
-    Luontipvm : 26.0x.20xx
+    Testitapauksen suunnittelija: Teemu Sormunen
+    Testitapauksen hyväksyjä: Teemu Sormunen
+    Luontipvm : 2.04.2017
 
 Päivityshistoria
 
-    versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+    versio 1 - 2.04.2017 - Teemu Sormuinen - testitapaus luotu
 
 Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-Lähde testille
+Pyritään testaamaan palvelun kielen vaihto (Suomi Englanti)
 
 Minkä pohjalta testi on suunniteltu?
 
-    vaatimus,ominaisuus,
+  REQ02x 	Kielivaihtoehdot suomi ja englanti
 
 Alkutilanne (Pre-state):
 
-    Mitä pitää olla valmiina ennen testin suorittamista?
+    Kirjautunut palveluun
 
 Testiaskeleet (Test Steps)
 
 Askel ja odotettu tulos
 
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
+    Step1: valitaan kielivalikosta englanti : Palvelun kieli vaihtuu englanniksi
 
-Huomioitava testin aikana
+    Step2: Valitaan kielivalikosta suomi: Palvelun kieli vaihtuu suomeksi
 
-    Huomio 1
+
 
 Testin lopputilanne (End-State)
 Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-    PASS:
-    FAIL:
+    PASS: Kielen vaihto onnistui
+    FAIL: Kielen vaihto epäonnistui
