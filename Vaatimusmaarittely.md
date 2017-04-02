@@ -52,7 +52,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ01x | Järjestelän tulee toimia kaikilla yleisimmillä selaimilla |
+| REQ01x | Järjestelmän tulee toimia kaikilla yleisimmillä selaimilla |
 | REQ02x | Kielivaihtoehdot suomi ja englanti |
 | REQ03x | toimii vähintään 250:n yhtäaikaisen käyttäjän käyttäesssä palvelua |
 | REQ04x | UTF-8 tuki |
