@@ -1,4 +1,4 @@
-Testitapaus ID : REQ002
+Testitapaus ID : Testi0002
 
     Testitapauksen suunnittelija: Teemu Sormunen
     Testitapauksen hyväksyjä: Teemu Sormunen
