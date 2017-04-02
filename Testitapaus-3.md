@@ -1,45 +1,41 @@
-Testitapaus ID : TCID1234
+Testitapaus ID : Testi0003
 
-    Testitapauksen suunnittelija: xxxx
-    Testitapauksen hyväksyjä: xx
-    Luontipvm : 26.0x.20xx
+    Testitapauksen suunnittelija: Teemu Sormunen
+    Testitapauksen hyväksyjä: Teemu Sormunen
+    Luontipvm : 2.04.2017
 
 Päivityshistoria
 
-    versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+    versio 1 - 2.04.2017 - Teemu Sormunen - testitapaus luotu
 
 Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-Lähde testille
+Testataan palvelun käytön estäminen liiaan useasti väärin syötetyn salasanan johdosta
 
 Minkä pohjalta testi on suunniteltu?
 
-    vaatimus,ominaisuus,
+    REQ005 	Jos salasana syötetään väärin 3 kertaa 5min aikana estetään palvelun käyttö kyseisestä IP:osoitteesta muutamaksi tunniksi
 
 Alkutilanne (Pre-state):
 
-    Mitä pitää olla valmiina ennen testin suorittamista?
+    
 
 Testiaskeleet (Test Steps)
 
 Askel ja odotettu tulos
 
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
-    Step
+    Step1:   Syötetään käyttäjätunnus: Ei pitäisi tapahtua mitään
 
-Huomioitava testin aikana
+    Step2:   Syötetään väärä salasana: Ei pitäisi tapahtua mitään
 
-    Huomio 1
+    Step3:   Painetaan kirjaudu nappia: Pitäisi tulla ilmoitus väärästä salasanasta
 
+    Step4:   Toistetaan step1-3 3 kertaa:  Palvelun pitäisi ilmoittaa että palvelun käyttö on estetty kyseisetä IP-osoitteesta X:tunniksi
+    
+
+   
 Testin lopputilanne (End-State)
 Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-    PASS:
-    FAIL:
+    PASS: Palvelun käyttö estetty kyseisestä IP-osoitteesta
+    FAIL: Palvelun käyttö jatkuu normaalisti
