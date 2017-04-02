@@ -1,8 +1,16 @@
 # Vaatimusmäärittely
 ## Sisällysluettelo
-* Johdatus
-* Sidosryhmä
-*Asiakastarina
+* [Johdatus](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#johdatus)
+* [Sidosryhmä](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#sidosrym%C3%A4)
+* [Asiakasprofiilit](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#asiakasprofiilit)
+* [Asiakastarina](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#asiakastarina)
+* [Touchpoint](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#touchpoint)
+* [Yleiset käyttötapaukset](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
+* [Toiminnalliset vaatimukset](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
+* [Ei toiminnalliset vaatimukset](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Mockup](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
+* [Ominaisuudet](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
+* [Testitapaukset](https://github.com/TeemuSormunen/TTOS0100/wiki/Vaatimusmaarittely#testitapaukset)
 
 
 ## Johdatus
@@ -83,7 +91,7 @@ Opiskelija löytää opinnäytetyön tilaajan ja keksii aiheen, jonka jälkeen h
 
 
 
-## Palvelu MockUp-prototyyppi
+## Palvelun MockUp-prototyyppi
 ![](https://github.com/TeemuSormunen/TTOS0100/blob/master/mokki.PNG)
 [MockUp](https://www.fluidui.com/editor/live/preview/p_CRJUgBeVr92vmJWkDFJFwhILTHggfuzt.1490736311393)
 
