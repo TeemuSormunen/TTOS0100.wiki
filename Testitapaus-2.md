@@ -11,7 +11,7 @@ Päivityshistoria
 Testitapauksen kuvaus
 
 Pyritään testaamaan tiedoston lisääminen palveluun
-Lähde testille
+
 
 Minkä pohjalta testi on suunniteltu?
 
