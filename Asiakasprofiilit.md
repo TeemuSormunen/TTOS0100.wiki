@@ -51,7 +51,7 @@ Teppo on aina ollut kiinnostunut enemmän autoista kuin tietokoneista. Omistaa v
 
 ## Asiakasprofiili 4
 
-![]()
+![](https://github.com/TeemuSormunen/TTOS0100/blob/master/teacher1.jpg)
 
   * Liisa
   * Toiminut opettajana jo 30 vuotta. Ei pidä nykyajan laitteista vaan haluaa hoitaa asiat perinteisesti.
@@ -64,7 +64,7 @@ Teppo on aina ollut kiinnostunut enemmän autoista kuin tietokoneista. Omistaa v
 Ei juurikaan omista elektronisia laitteita. Käyttää tietokonetta vain pakon edessä
 ## Asiakasprofiili 5
 
-![]()
+![](https://github.com/TeemuSormunen/TTOS0100/blob/master/teacher2.jpg)
 
   * Timo
   * Pidetty opettaja oppilaiden keskuudessa ei vaadi liikoja
@@ -78,7 +78,7 @@ Omistaa paljon laitteita ja mielellään opettelee uuden tekniikan käyttöä
 
 ## Asiakasprofiili 6
 
-![]()
+![](https://github.com/TeemuSormunen/TTOS0100/blob/master/tilaaja.jpg)
 
   * Esa
   * Ison yrityksen toimitusjohtaja. Ei välitä juuri muusta kun rahasta
